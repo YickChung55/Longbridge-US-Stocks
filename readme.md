@@ -67,6 +67,14 @@ sudo systemctl status us-stock-bot --no-pager
 
 # 查看最新运行日志
 sudo journalctl -u us-stock-bot -n 30 --no-pager
+
+# 退出 Python 虚拟环境 (.venv)
+deactivate
+
+# 重新连上机器并回到 us-stock-bot 目录、启用虚拟环境：
+ssh ubuntu@IP或域名
+cd ~/us-stock-bot
+source .venv/bin/activate
 ```
 
 ---
