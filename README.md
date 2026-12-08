@@ -1,4 +1,3 @@
-# Longbridge-US-Stocks
 # US Stock Bot
 
 基于 Python、`longbridge` SDK 与 Telegram Bot API 的美股行情监控服务，运行于 `systemd`（`us-stock-bot`）。采用**按需查询 + 阶梯异动提醒**模式，避免高频定时推送干扰。
