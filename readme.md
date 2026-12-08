@@ -84,7 +84,6 @@ sudo journalctl -u us-stock-bot -n 30 --no-pager
    - 定期刷新快照与基准价、美东收盘后发送当日涨跌幅简报、在 Longbridge `ACCESS_TOKEN` 到期前 7 天内发出续期提醒。
 5. **自选增删规则与分组修正**：
    - `/add` 仅写入 `custom` 组，添加前先检查是否已存在于各分组；`/del` 仅从 `custom` 组删除，删除前先检查是否存在，并**禁止删除美股七姐妹**。
-   - 修正 `watchlist.json`，确保 `TSLA.US` 归属 `mag7` 分组。
 
 ---
 
