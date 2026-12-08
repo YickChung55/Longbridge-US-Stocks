@@ -1,0 +1,30 @@
+{
+  "mag7": [
+    "AAPL.US",
+    "MSFT.US",
+    "NVDA.US",
+    "AMZN.US",
+    "GOOGL.US",
+    "META.US",
+    "TSLA.US"
+  ],
+  "custom": [
+    "ANT.US",
+    "SPCX.US",
+    "INTC.US",
+    "AMD.US",
+    "ORCL.US",
+    "CRCL.US",
+    "COIN.US",
+    "CEG.US",
+    "PLTR.US",
+    "MU.US",
+    "TSM.US",
+    "ABBV.US",
+    "LLV.US"
+  ],
+  "index": [
+    "VOO.US",
+    "QQQ.US",
+    "SOXX.US"
+  ]
