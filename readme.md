@@ -73,7 +73,7 @@ sudo journalctl -u us-stock-bot -n 30 --no-pager
 
 ## 4. 核心功能与调整记录
 
-1. **打通 Telegram 群聊与服务运行**：确认 Supergroup（`-1005623928733`）消息收发正常，配置 `.env` 并启动 `us-stock-bot`。
+1. **打通 Telegram 群聊与服务运行**：确认 Supergroup消息收发正常，配置 `.env` 并启动 `us-stock-bot`。
 2. **从定时推送改为按需查询**：取消高频自动刷屏，后台持续订阅行情更新缓存，仅在发送查询指令时回复报价。
 3. **三组划分与七姐妹标示**：
    - **美股七姐妹（`mag7`）**：`AAPL.US`、`MSFT.US`、`NVDA.US`、`AMZN.US`、`GOOGL.US`、`META.US`、`TSLA.US`（带 `[七姐妹]` 标示，受删除保护）。
