@@ -1,12 +1,12 @@
 # US Stock Bot（Longbridge + Telegram）
 
-基于 Longbridge（长桥）行情接口与 Telegram Bot 的美股监控服务，运行于 OCI Ubuntu（`ubuntu@vcn-osaka`）并通过 `systemd`（`us-stock-bot`）托管。系统采用**按需查询 + 阶梯异动提醒**模式，减少日常高频推送干扰，同时支持群内动态管理自选与查看系统状态。
+基于 Longbridge（长桥）行情接口与 Telegram Bot 的美股监控服务，运行于 OCI Ubuntu并通过 `systemd`（`us-stock-bot`）托管。系统采用**按需查询 + 阶梯异动提醒**模式，减少日常高频推送干扰，同时支持群内动态管理自选与查看系统状态。
 
 ---
 
 ## 1. 前置环境安装
 
-在 `ubuntu@vcn-osaka:~$` 终端中执行以下命令，安装系统依赖、创建项目目录、初始化 Python 虚拟环境并安装核心三方库：
+在 `ubuntu@:~$` 终端中执行以下命令，安装系统依赖、创建项目目录、初始化 Python 虚拟环境并安装核心三方库：
 
 ```bash
 sudo apt update && sudo apt install -y python3-pip python3-venv
