@@ -1,0 +1,26 @@
+#临时行情诊断脚本，用来直接看 Longbridge 接口对某只股票（eg：SPCX.US）返回的原始数据，排查“机器人推送的价格/时段为什么和预期不一致”
+
+cd ~/us-stock-bot && .venv/bin/python - <<'EOF'
+import time
+from dotenv import load_dotenv
+from longbridge.openapi import Config, QuoteContext, SubType
+
+load_dotenv("/home/ubuntu/us-stock-bot/.env")
+ctx = QuoteContext(Config.from_apikey_env())
+
+sym = "SPCX.US"
+qs = ctx.quote([sym])
+for q in qs:
+    print("SNAPSHOT:", {k: getattr(q, k) for k in dir(q) if not k.startswith("_") and not callable(getattr(q, k))})
+
+pushed = []
+def on_q(s, ev):
+    pushed.append({k: getattr(ev, k) for k in dir(ev) if not k.startswith("_") and not callable(getattr(ev, k))})
+
+ctx.set_on_quote(on_q)
+ctx.subscribe([sym], [SubType.Quote])
+time.sleep(5)
+print("PUSHED COUNT:", len(pushed))
+for item in pushed[-3:]:
+    print("PUSH:", item)
+EOF
