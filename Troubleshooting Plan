@@ -1,4 +1,4 @@
-#临时行情诊断脚本，用来直接看 Longbridge 接口对某只股票（eg：SPCX.US）返回的原始数据，排查“机器人推送的价格/时段为什么和预期不一致”
+## 临时行情诊断脚本，用来直接看 Longbridge 接口对某只股票（eg：SPCX.US）返回的原始数据，排查“机器人推送的价格/时段为什么和预期不一致”
 
 cd ~/us-stock-bot && .venv/bin/python - <<'EOF'
 import time
